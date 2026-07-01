@@ -1,0 +1,25 @@
+<div class="main-container">
+  <h1>{{ title }}</h1>
+  
+  <mat-tab-group>
+    <mat-tab label="Главная">
+      <p>Добро пожаловать в главный компонент!</p>
+      <button mat-raised-button color="primary" routerLink="/page">
+        Перейти на страницу
+      </button>
+    </mat-tab>
+    <mat-tab label="Информация">
+      <p>Информация о приложении</p>
+      <ul>
+        <li>Angular приложение</li>
+        <li>С использованием Material Design</li>
+        <li>Lazy Loading модулей</li>
+      </ul>
+    </mat-tab>
+    <mat-tab label="Контакты">
+      <p>Контактная информация</p>
+      <p>Email: example@example.com</p>
+      <p>Телефон: +7 (999) 123-45-67</p>
+    </mat-tab>
+  </mat-tab-group>
+</div>

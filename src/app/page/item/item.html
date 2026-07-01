@@ -1,0 +1,29 @@
+<div class="item-container">
+  <h2>Компонент Item</h2>
+  <p class="subtitle">Загружен с помощью Lazy Loading</p>
+  
+  <mat-tab-group>
+    <mat-tab label="Список элементов">
+      <ul>
+        <li *ngFor="let item of items">{{ item }}</li>
+      </ul>
+    </mat-tab>
+    <mat-tab label="Детали">
+      <p>Детальная информация об элементах:</p>
+      <div *ngFor="let item of items" class="detail-item">
+        <strong>{{ item }}</strong> - подробное описание элемента
+      </div>
+    </mat-tab>
+    <mat-tab label="Статистика">
+      <p>Всего элементов: {{ items.length }}</p>
+      <p>Последний элемент: {{ items[items.length - 1] }}</p>
+    </mat-tab>
+  </mat-tab-group>
+  
+  <div class="button-group">
+    <button mat-raised-button color="accent" routerLink="/">На главную</button>
+    <button mat-stroked-button color="primary" (click)="items.push('Item ' + (items.length + 1))">
+      Добавить элемент
+    </button>
+  </div>
+</div>
